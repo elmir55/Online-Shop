@@ -22,17 +22,7 @@ Welcome to **My Online Shop**, a modern and responsive e-commerce platform desig
 - **Routing Library:** React Router v6
 - **Styling:** Custom CSS (mobile-first design)
 - **Version Control:** Git & GitHub
-- **Deployment:** Netlify
-
+ 
 ---
 
-## 🚧 Future Enhancements
-
-- 🔐 User authentication (login/register)
-- 💳 Stripe integration for secure payments
-- 🌙 Light/dark theme toggle
-- 🔍 Product search & filtering
-- 📦 Admin dashboard to manage inventory
-- 🌐 Multi-language support (i18n)
-
----
+ 
