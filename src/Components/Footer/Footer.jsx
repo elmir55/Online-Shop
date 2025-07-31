@@ -37,7 +37,7 @@ const Footer = () => {
 
       <div onClick={scrollToTop} className="footer-copyright">
         <hr />
-        <p>&copy; 2024 Shopper. All rights reserved.</p>
+        <p>&copy; 2025 Shopper. All rights reserved.</p>
       </div>
     </div>
   );

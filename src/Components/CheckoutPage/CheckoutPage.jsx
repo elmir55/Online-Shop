@@ -32,15 +32,13 @@ const CheckoutPage = () => {
       totalAmount: getTotalCartAmount(),
     };
 
-    // Navigate to the Order Confirmation page with order details
-    navigate('/order-confirmation', { state: orderDetails });
+     navigate('/order-confirmation', { state: orderDetails });
   };
 
   return (
     <>
       <div className="checkout_container">
-        <div className="billing_address-container">
-          {/* Billing Address */}
+         <div className="billing_address-container">
 
           <div className="billing_address-details">
             <h2>Billing Details</h2>
@@ -112,12 +110,12 @@ const CheckoutPage = () => {
           </div>
         </div>
 
-        {/* Order dertails */}
+        
         <div className="checkout_order_details-container">
           <h2>Order Details</h2>
           <div className="checkout_order_details">
             {all_products.map((e) => {
-              const quantity = cartItems[e.id]; // Get quantity for the product
+              const quantity = cartItems[e.id]; 
 
               if (quantity > 0) {
                 return (
@@ -161,11 +159,7 @@ const CheckoutPage = () => {
                   <h3>Total</h3>
                   <h3>${getTotalCartAmount()}</h3>
                 </div>
-              </div>
-              {/* <Link to="/order-confirmation">
-                <button>PLACE ORDER</button>
-              </Link> */}
-
+              </div> 
               <button onClick={handlePlaceOrder}>PLACE ORDER</button>
             </div>
           </div>
